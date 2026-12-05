@@ -1,0 +1,20 @@
+{
+  "name": "minimalmodbus",
+  "package": "minimalmodbus",
+  "version": "1.0.0",
+  "title": "مكتبة minimalmodbus — مكتبة minimalmodbus للغة APL للغة APL",
+  "description": "مكتبة minimalmodbus للغة APL. كلمات عربية للغة APL تلف حزمة minimalmodbus.",
+  "entry": "minimalmodbus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "minimalmodbus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "minimalmodbus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-minimalmodbus"
+}
