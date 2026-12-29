@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة minimalmodbus للغة APL
 
 مكتبة minimalmodbus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `minimalmodbus`.
